@@ -1,10 +1,10 @@
 # E-commerce Sales Analytics Dashboard
 
+[![CI](https://github.com/dgh19981102-max/ecommerce-sales-analytics-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/dgh19981102-max/ecommerce-sales-analytics-dashboard/actions/workflows/ci.yml)
+
 **From 1 million messy transaction lines to a clean dataset, customer segments, an interactive dashboard and a one-command Excel report.**
 
 ![Dashboard overview](docs/screenshots/01_dashboard_overview.png)
-
-**Live demo:** https://YOUR-APP-NAME.streamlit.app  <!-- replace after deploying, see "Deploy" below -->
 
 ---
 
@@ -76,7 +76,7 @@ python -m src.report_excel --period week                # latest complete week
 python -m src.report_excel --period month --date 2011-09-15
 
 pip install -r requirements-dev.txt
-pytest -q                                               # 14 unit tests for cleaning, analysis, report periods
+pytest -q                                               # 20 unit tests for cleaning, analysis, report generation
 jupyter notebook notebooks/                             # step-by-step notebooks
 ```
 
@@ -110,7 +110,7 @@ jupyter notebook notebooks/                             # step-by-step notebooks
 
 1. Push this repo to GitHub (public).
 2. Go to https://share.streamlit.io → **Create app** → pick the repo, branch `main`, main file `app/streamlit_app.py`, Python 3.11+.
-3. Deploy, then paste the URL into the "Live demo" line at the top of this README.
+3. Click **Deploy** — the pre-cleaned parquet files in `data/processed/` are included so the app boots immediately.
 
 ## Data source & license
 
